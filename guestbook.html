@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="장기택의 온라인 방명록">
+    <title>방명록 | 장기택</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/w3-css/4.1.0/w3.min.css">
+    <script src="load-config.js" defer></script>
+    <script src="guestbook.js" defer></script>
+  </head>
+  <body class="w3-light-grey">
+    <header class="w3-container w3-teal w3-padding-16"><h1>장기택의 방명록</h1><p>따뜻한 인사와 메시지를 남겨 주세요.</p></header>
+    <nav class="w3-bar w3-white w3-card" aria-label="주 메뉴">
+      <a class="w3-bar-item w3-button w3-mobile" href="index.html">홈</a>
+      <a class="w3-bar-item w3-button w3-mobile" href="about.html">자기소개</a>
+      <a class="w3-bar-item w3-button w3-mobile w3-teal" href="guestbook.html" aria-current="page">방명록</a>
+    </nav>
+    <main class="w3-content w3-padding">
+      <p id="config-status" role="status">설정을 확인하고 있습니다.</p>
+      <p id="notice" role="status"></p>
+      <fieldset id="actions" class="w3-border-0" aria-label="방명록" disabled>
+        <section class="w3-container w3-card w3-white">
+          <h2>메시지 남기기</h2>
+          <form id="guestbook-form">
+            <p><label for="name">이름 또는 별명</label>
+              <input class="w3-input w3-border" id="name" maxlength="30" autocomplete="name" required></p>
+            <p><label for="message">메시지</label>
+              <textarea class="w3-input w3-border" id="message" rows="2" maxlength="500" required></textarea></p>
+            <p><button class="w3-button w3-teal" id="submit-button" type="submit">메시지 저장</button></p>
+          </form>
+        </section>
+        <section class="w3-container w3-card w3-white w3-margin-top">
+          <h2>남겨진 메시지</h2>
+          <button class="w3-button w3-teal" id="reload-button" type="button">목록 불러오기</button>
+          <p id="load-notice" role="status"></p>
+          <p><label for="edit-message">수정할 메시지</label>
+            <textarea class="w3-input w3-border" id="edit-message" rows="2" maxlength="500"></textarea></p>
+          <ul id="list" class="w3-ul w3-responsive"></ul>
+        </section>
+      </fieldset>
+    </main>
+    <footer class="w3-container w3-center w3-padding-16"><p>장기택 · 웹 프로그래밍 포트폴리오</p></footer>
+  </body>
+</html>
