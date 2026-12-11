@@ -4,7 +4,7 @@
 
 ## 공개 주소
 
-- GitHub 저장소: https://github.com/jize996-spec/web-week14
+- GitHub 저장소: https://github.com/jizez996-spec/web-week14.git
 - GitHub Pages: https://jizez996-spec.github.io/web-week14/
 
 Pages 배포가 켜진 뒤 위 주소에서 홈, 자기소개, 방명록 페이지와 메뉴를 확인할 수 있습니다. 정적 사이트에서는 비밀 설정을 제공하지 않으므로 방명록 기능은 로컬에서 시연합니다.
