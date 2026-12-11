@@ -2,7 +2,8 @@ const name = '장기택';
 const hour = new Date().getHours();
 const greeting = document.querySelector('#greeting');
 const countBox = document.querySelector('#count');
-const helloButton = document.querySelector('#hello-button');
+const greetingForm = document.querySelector('#greeting-form');
+const greetingInput = document.querySelector('#greeting-input');
 const darkButton = document.querySelector('#dark-button');
 let count = 0;
 
@@ -25,8 +26,11 @@ function countUp() {
 
 greeting.textContent = `${greet(name)} ${hello(hour)}`;
 
-helloButton.addEventListener('click', function () {
-  greeting.textContent = '장기택의 페이지에 오신 것을 환영합니다!';
+greetingForm.addEventListener('submit', function (event) {
+  event.preventDefault();
+  const message = greetingInput.value.trim();
+  if (!message) return;
+  greeting.textContent = message;
   countUp();
 });
 

@@ -25,10 +25,13 @@
         <img src="images/profile.png" alt="장기택의 프로필 이미지" width="160" class="w3-image">
         <p>웹 기술을 하나씩 익히며 나만의 페이지를 만들고 있습니다.</p>
         <p id="greeting" aria-live="polite">인사말을 준비하고 있습니다.</p>
-        <p>
-          <button class="w3-button w3-teal" id="hello-button" type="button">인사 바꾸기</button>
+        <form id="greeting-form">
+          <p><label for="greeting-input">원하는 인사말 입력</label>
+            <input class="w3-input w3-border" id="greeting-input" maxlength="80" placeholder="예: 오늘도 좋은 하루 보내세요!" required></p>
+          <p><button class="w3-button w3-teal" id="hello-button" type="submit">인사 적용</button>
           <button class="w3-button w3-border" id="dark-button" type="button" aria-pressed="false">다크 모드</button>
-        </p>
+          </p>
+        </form>
         <p id="count" aria-live="polite">클릭 0회</p>
         <h3>요즘의 관심사</h3>
         <ul>

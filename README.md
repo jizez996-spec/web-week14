@@ -4,8 +4,8 @@
 
 ## 공개 주소
 
-- GitHub 저장소: https://github.com/jizez996-spec/web-week14.git
-- GitHub Pages: https://jizez996-spec.github.io/web-week14/
+- GitHub 저장소: https://github.com/jize996-spec/web-week14
+- GitHub Pages: https://jize996-spec.github.io/web-week14/
 
 Pages 배포가 켜진 뒤 위 주소에서 홈, 자기소개, 방명록 페이지와 메뉴를 확인할 수 있습니다. 정적 사이트에서는 비밀 설정을 제공하지 않으므로 방명록 기능은 로컬에서 시연합니다.
 
@@ -20,7 +20,7 @@ Pages 배포가 켜진 뒤 위 주소에서 홈, 자기소개, 방명록 페이�
 ## 기능과 캡처
 
 - 세 페이지 이동과 모바일 메뉴: 홈, 자기소개, 방명록의 메뉴를 사용합니다. 375px 화면에서도 메뉴가 세로로 배치됩니다.
-- 홈 버튼: 인사말을 바꾸고, 다크 모드를 켜고 끄며, 버튼 클릭 수를 표시합니다.
+- 홈 기능: 원하는 인사말을 직접 입력해 적용하고, 다크 모드를 켜고 끄며, 버튼 클릭 수를 표시합니다.
 - 글 저장: 이름과 메시지를 보내고 새 메시지 번호를 확인합니다 (POST).
 - 목록과 새로고침: 저장한 메시지를 조회하고 새로고침 후에도 다시 확인합니다 (GET).
 - 글 수정: 메시지를 수정하고 같은 번호에 내용이 반영되었는지 확인합니다 (PATCH).
@@ -28,7 +28,7 @@ Pages 배포가 켜진 뒤 위 주소에서 홈, 자기소개, 방명록 페이�
 
 ### 홈 화면
 
-GitHub Pages 공개 주소에서 인사말 변경과 다크 모드를 실행하고 버튼 클릭 3회를 확인했습니다.
+GitHub Pages 공개 주소에서 인사말 입력·적용, 다크 모드와 버튼 클릭 수를 확인했습니다.
 
 ![공개 사이트의 다크 모드와 클릭 횟수](screenshots/home-dark.png)
 
@@ -49,7 +49,7 @@ GitHub Pages 공개 주소에서 인사말 변경과 다크 모드를 실행하�
 - `guestbook.js`의 `submitMessage`, `loadMessages`, `updateMessage`, `deleteMessage`가 각각 POST, GET, PATCH, DELETE 요청을 보냅니다.
 - 각 요청은 `fetch` 응답을 확인하고, 저장된 번호나 조회 결과를 상태 문구와 메시지 목록에 표시합니다. 수정은 같은 번호로 GET해 내용을 비교하고, 삭제는 같은 번호의 GET 결과가 빈 배열인지 확인합니다.
 - `load-config.js`는 `config.json`을 읽고 URL과 필수 값을 검사한 뒤 방명록 기능을 활성화합니다.
-- `app.js`는 인사말 변경, 다크 모드, 클릭 횟수를 관리합니다.
+- `app.js`는 입력한 인사말 적용, 다크 모드, 클릭 횟수를 관리합니다.
 
 ## 해결한 문제와 알려진 제한
 
